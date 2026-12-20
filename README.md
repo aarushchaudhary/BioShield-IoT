@@ -172,3 +172,27 @@ npm run preview
 
 #### 🌐 Network Considerations
 If you are testing with the Android app on the same WiFi network, make sure to set the API URL in the Web Portal to your machine's local IP address (e.g., `http://192.168.1.100:8000`) instead of `localhost`.
+
+---
+
+## 📄 License
+
+This project is licensed under the **GNU Affero General Public License v3.0 (AGPL-3.0)**. See the [LICENSE](LICENSE) file for details.
+
+```text
+BioShield IoT - A biometric IoT security system using non-invertible BioHashing, FastAPI, React, and an Android edge scanner.
+Copyright (C) 2026  Aarush Chaudhary
+
+This program is free software: you can redistribute it and/or modify
+it under the terms of the GNU Affero General Public License as published by
+the Free Software Foundation, either version 3 of the License, or
+(at your option) any later version.
+
+This program is distributed in the hope that it will be useful,
+but WITHOUT ANY WARRANTY; without even the implied warranty of
+MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.  See the
+GNU Affero General Public License for more details.
+
+You should have received a copy of the GNU Affero General Public License
+along with this program.  If not, see <https://www.gnu.org/licenses/>.
+```
